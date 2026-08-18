@@ -15,3 +15,8 @@ Una comida picante y gastronomicamente famosa y grandiosa
 -**Agua de horchata**:un agua usando horchata y leche para un sabor grandioso y un alivio al picante 
 -**Agua de tamarindo**:Usando tamarindos previamente seleccionados se hace este agua con gran sabor y disfrute al paladar
 -**Coca-cola**:Nada mejor para acompañar unos tacos 
+
+
+##Consejos y recomendaciones
+-Disfrutar y si no le gusta una opcion picante  informar al chef para hacer la excepcion
+-No acosar al chef a decirle que quiere leche de la suya en el agua de horchata
