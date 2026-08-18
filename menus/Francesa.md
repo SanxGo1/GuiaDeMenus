@@ -15,3 +15,7 @@ En este tipo de comida se trata de mantener un balance entre lo tradicional y su
 -**Malteada de fresa**:La mejor opcion para el krembule ,hecha con fresas seleccionadas y usando mejores ingredientes 
 -**Chocolate**:Una buen alternativa y usando cacao natural con leche y gran sabor 
 -**Coca-cola**:Una bebida gratificante ,gaseosa y rica 
+
+##Consejos y recomendaciones
+-tratar de probar la comida por separado de la bebida para disfrutar de su sabor 
+-No combinar chocolate con mojarra frita ya que puede causar problemas estomacales
