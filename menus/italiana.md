@@ -14,3 +14,8 @@ Una comida fina ,usando ingredientes previamente seleccionados y utilizando lo m
 ##Bebidas recomendadas
 -**Soda**:Una bebida ligera y perfecta si desea ordenar la pasta
 -**Café**:Usando granos de café exportados desde colombia se usan para una forma de poder probarlo y probar mas los sabores tradicionales
+
+
+##Consejos y Recomendaciones
+-Comer o tomar todo lo mas pronto posible para sentir los sabores de manera mas exacta y gratificante
+-No comerse la cuchara ni el florero de la mesa
