@@ -14,3 +14,8 @@ Un menu para gente cuyo estomago es fuerte y resistente ya que la comida tipica 
 -**Sprite tipico**:Usando la bebida sprite se muele hielo y se combina con un saborisante artificial dando a luz una gran bebida tipica 
 -**Jugo de borojo**:Gran fruta para dar un juego en base de agua y azucar que ayuda a mejor virilidad
 -**Agua limon**:La mejor bebida si deseas no tener una indigestion y da una hidratacion optima
+
+
+##Consejos y recomendaciones 
+-Probar estos alimentos bajo su propio riesgo ya que son alimentos hechos para un paladar no tan exigente 
+-La mejor bebida para esto es el agua limon
