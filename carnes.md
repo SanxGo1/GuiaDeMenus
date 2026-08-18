@@ -15,3 +15,7 @@ asi se preserva una textura suave y uniforme a la carne,todo se cocina a la parr
 -**Refajo**:Una gran eleccion si deseas con carne,contiene cerveza,guarapo y gaseosa cola
 -**Coca-cola**:Si no deseas tomar alcohol esta es la mejor opcion y deliciosa
 -**Limonada de panela**:La mejor bebida si no quieres algo muy artificial,hecha con limon.agua y panela 
+
+##Consejos y recomendaciones
+- Asegurate de comer las carnes pronto ya que cuando se enfrian la carne tiende a ponerse un poco mas dura y dificil de masticar
+- Siempre asegurate de tener el respectivo aji para hecharle a la yuca y disfrutar mas
