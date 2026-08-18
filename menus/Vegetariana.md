@@ -15,3 +15,9 @@ Este menu es una opcion para gente que no desee carne ni nada parecido que se of
 -**Soda**:algo liviano y ayuda a una mejor digestion
 -**Coca-cola**:Para un gran disfrute y pueda tener a cabo algo gaseoso y dulce
 -**Leche**:si eres de esa gente raro que come con leche esta es la mejor opcion 
+
+
+##Consejos y recomendaciones 
+-Estas opciones no son libres de gluten,ni se preparan de esa forma
+-todo es consumo propio no se le juzgara
+-no anunciar a medio restaurante que es vegana
